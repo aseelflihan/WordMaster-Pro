@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordMaster Pro - Master English Vocabulary with AI & Spaced Repetition</title>
+    <meta name="description" content="Save and learn English vocabulary with AI-powered Chrome Extension & Android App. 12 practice modes, Gemini AI, Spaced Repetition System. Free forever!">
+    <meta name="keywords" content="English vocabulary, learn English, Chrome extension, vocabulary app, AI learning, spaced repetition, language learning">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="WordMaster Pro - Master English Vocabulary with AI">
+    <meta property="og:description" content="Save words while browsing and practice with 12 game modes. AI-powered learning with sync across devices.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/logo.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WordMaster Pro - Master English Vocabulary with AI">
+    <meta name="twitter:description" content="Save words while browsing and practice with 12 game modes. AI-powered learning with sync across devices.">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- 1. Header -->
+        <header>
+            <div class="logo-container">
+                <img src="assets/logo.png" alt="WordMaster Pro" class="logo-img">
+                <span class="brand-name">WordMaster Pro</span>
+            </div>
+            <a href="mailto:aseelflihan@gmail.com" class="support-link">Support</a>
+        </header>
+
+        <!-- 2. Hero Section (النص يسار والصورة يمين) -->
+        <section class="hero">
+            <!-- الجزء الأيسر: النصوص والأزرار -->
+            <div class="hero-text">
+                <h1>Master English Vocabulary with <span class="highlight">AI Power</span></h1>
+                <p>
+                    Save words while browsing with our <b>Chrome Extension</b>, and practice them on the go with our <b>Android App</b>.
+                    Seamless sync, Gemini AI, and Spaced Repetition.
+                </p>
+                
+                <!-- الأزرار -->
+                <div class="buttons-container">
+                    <!-- زر إضافة كروم -->
+                    <a href="https://chromewebstore.google.com/detail/wordmaster-pro/ddnbpceejnlbmafbgandnphopcdchnki" target="_blank" class="download-btn chrome-btn">
+                        <i class="fab fa-chrome"></i> Add to Chrome - It's Free
+                    </a>
+
+                    <!-- زر تطبيق الأندرويد -->
+                    <a href="https://drive.google.com/file/d/1CSqUt6iMRR0CjSgDENLAKniGQLpXarPT/view?usp=sharing" target="_blank" class="download-btn android-btn">
+                        <i class="fab fa-android"></i> Download App - Free
+                    </a>
+                </div>
+                
+                <!-- Trust Badges -->
+                <div class="trust-badges">
+                    <span class="badge"><i class="fas fa-check-circle"></i> Free Forever</span>
+                    <span class="badge"><i class="fas fa-shield-alt"></i> No Credit Card</span>
+                    <span class="badge"><i class="fas fa-lock"></i> Privacy First</span>
+                </div>
+
+                <!-- صندوق المزامنة (تم إصلاح التصميم) -->
+                <div class="install-guide">
+                    <div class="guide-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="guide-text">
+                        <strong>Sync Available:</strong> 
+                        <span>Log in with Google to sync words instantly between Chrome & Android.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الجزء الأيمن: السلايدر -->
+            <div class="hero-image">
+                <div class="slideshow-container" id="dynamic-slider">
+                    <!-- الصور تظهر هنا تلقائياً -->
+                    
+                    <!-- أزرار التحكم -->
+                    <a class="prev" onclick="plusSlides(-1)">❮</a>
+                    <a class="next" onclick="plusSlides(1)">❯</a>
+                    
+                    <!-- النقاط -->
+                    <div id="dots-container" style="text-align:center; margin-top: 15px;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Stats Section -->
+        <section class="stats-section">
+            <div class="stat-item">
+                <div class="stat-number">🚀</div>
+                <div class="stat-label">Just Launched</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Practice Modes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Free Forever</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">14</div>
+                <div class="stat-label">Languages Supported</div>
+            </div>
+        </section>
+
+        <!-- 4. How It Works -->
+        <section class="how-it-works">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">🖱️</div>
+                    <h3>Save Words</h3>
+                    <p>Right-click any word while browsing to save it instantly</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">🤖</div>
+                    <h3>AI Generates</h3>
+                    <p>Gemini AI creates meanings, translations, and examples</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">🎮</div>
+                    <h3>Practice</h3>
+                    <p>Review with 12 game modes using Spaced Repetition</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">🎓</div>
+                    <h3>Master It</h3>
+                    <p>Track progress and build vocabulary mastery</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Features -->
+        <section class="features">
+            <h2 class="section-title">One Account, Two Platforms</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">🧩</div>
+                    <h3>Chrome Extension</h3>
+                    <p>Right-click any word on any website to save it instantly with AI definitions and examples.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h3>Android App</h3>
+                    <p>Review your saved words anywhere. Practice with 12 game modes and SRS algorithm.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤖</div>
+                    <h3>Gemini AI</h3>
+                    <p>Auto-generate meanings, translations, sentences, and images for better retention.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>Real-time Sync</h3>
+                    <p>Words saved on your laptop appear instantly on your phone. Never lose your progress.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Video Demo Section -->
+        <section class="video-section">
+            <h2 class="section-title">See WordMaster Pro in Action</h2>
+            <div class="video-container">
+                <a href="https://www.youtube.com/watch?v=BV6WGFAlKOE" target="_blank" class="video-thumbnail-link">
+                    <img src="assets/video-thumbnail.jpg" alt="WordMaster Pro Demo - Learn Words Faster" class="video-thumb-img">
+                    <div class="video-play-overlay">
+                        <div class="play-icon">
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                        <div class="video-text">
+                            <h3>Watch Demo Video</h3>
+                            <p>See how WordMaster Pro helps you learn vocabulary faster</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 7. Game Modes -->
+        <section class="modes-section">
+            <h2 class="section-title">🎮 12 Practice Modes</h2>
+            <div class="modes-list">
+                <span class="mode-tag">Quiz Mode</span>
+                <span class="mode-tag">Reverse Quiz</span>
+                <span class="mode-tag">Spelling</span>
+                <span class="mode-tag">Scramble</span>
+                <span class="mode-tag">Match Pairs</span>
+                <span class="mode-tag">Flashcards</span>
+                <span class="mode-tag">Image Match</span>
+                <span class="mode-tag">Context</span>
+                <span class="mode-tag">Listening</span>
+                <span class="mode-tag">Synonyms</span>
+            </div>
+        </section>
+
+        <!-- 8. Testimonials -->
+        <section class="testimonials-section">
+            <h2 class="section-title">What Our Users Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"This extension changed how I learn English! The AI features are incredible and the sync between devices is seamless."</p>
+                    <div class="testimonial-author">
+                        <strong>Ahmed M.</strong>
+                        <span>IELTS Student</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Finally, a vocabulary app that actually works! The spaced repetition keeps me coming back and I'm remembering words better."</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah L.</strong>
+                        <span>English Teacher</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The 12 practice modes make learning fun! I use it every day and my vocabulary has improved significantly."</p>
+                    <div class="testimonial-author">
+                        <strong>Yuki T.</strong>
+                        <span>University Student</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Supported Languages -->
+        <section class="languages-section">
+            <h2 class="section-title">🌍 Supported Languages</h2>
+            <p class="languages-subtitle">Translate and learn English vocabulary in your native language</p>
+            <div class="languages-grid">
+                <div class="language-item">
+                    <span class="lang-flag">🇬🇧</span>
+                    <span class="lang-name">English</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇸🇦</span>
+                    <span class="lang-name">العربية</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇮🇩</span>
+                    <span class="lang-name">Indonesia</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇨🇳</span>
+                    <span class="lang-name">中文</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇫🇷</span>
+                    <span class="lang-name">Français</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇩🇪</span>
+                    <span class="lang-name">Deutsch</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇮🇳</span>
+                    <span class="lang-name">हिन्दी</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇮🇹</span>
+                    <span class="lang-name">Italiano</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇯🇵</span>
+                    <span class="lang-name">日本語</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇰🇷</span>
+                    <span class="lang-name">한국어</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇵🇹</span>
+                    <span class="lang-name">Português</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇷🇺</span>
+                    <span class="lang-name">Русский</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇪🇸</span>
+                    <span class="lang-name">Español</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag">🇹🇷</span>
+                    <span class="lang-name">Türkçe</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. FAQ Section -->
+        <section class="faq-section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is WordMaster Pro really free?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! WordMaster Pro is completely free to use. Both the Chrome extension and Android app are free with no hidden costs or subscriptions.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How does the sync feature work?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Simply sign in with your Google account on both the Chrome extension and Android app. Your vocabulary, progress, and settings will automatically sync in real-time across all devices.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is Spaced Repetition System (SRS)?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        SRS is a scientifically-proven learning technique that shows you words at optimal intervals for maximum retention. The system automatically schedules reviews when you're about to forget a word.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I use it offline?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        The Android app works offline for reviewing saved words. However, saving new words and AI features require an internet connection.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Which languages are supported for translation?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        We support 14 languages including Arabic, Chinese, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish, and English.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I get started?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Simply click "Add to Chrome" above to install the extension. Then right-click any word on any website to save it. Download the Android app to practice on the go!
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Final CTA -->
+        <section class="final-cta">
+            <h2>Ready to Master English Vocabulary?</h2>
+            <p>Join thousands of learners improving their English every day</p>
+            <div class="cta-buttons">
+                <a href="https://chromewebstore.google.com/detail/wordmaster-pro/ddnbpceejnlbmafbgandnphopcdchnki" target="_blank" class="cta-btn primary">
+                    <i class="fab fa-chrome"></i> Get Chrome Extension
+                </a>
+                <a href="https://drive.google.com/file/d/1CSqUt6iMRR0CjSgDENLAKniGQLpXarPT/view?usp=sharing" target="_blank" class="cta-btn secondary">
+                    <i class="fab fa-android"></i> Download Android App
+                </a>
+            </div>
+        </section>
+
+        <!-- 12. Footer -->
+        <footer id="contact">
+            <p>WordMaster Pro © 2026</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>|</span>
+                <a href="mailto:aseelflihan@gmail.com">Contact Us</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- كود الجافاسكريبت (تلقائي) -->
+    <script>
+        const folderPath = 'assets/';
+        const fileNamePrefix = 'screenshot';
+        const fileExtension = '.png';
+
+        document.addEventListener('DOMContentLoaded', function() {
+            loadImagesRecursively(1);
+        });
+
+        function loadImagesRecursively(index) {
+            let img = new Image();
+            let src = folderPath + fileNamePrefix + index + fileExtension;
+            img.src = src;
+
+            img.onload = function() {
+                let slideDiv = document.createElement('div');
+                slideDiv.className = 'mySlides fade';
+                slideDiv.innerHTML = `<img src="${src}" class="app-screenshot">`;
+                
+                let container = document.getElementById('dynamic-slider');
+                let prevBtn = document.querySelector('.prev');
+                container.insertBefore(slideDiv, prevBtn);
+
+                loadImagesRecursively(index + 1);
+            };
+
+            img.onerror = function() {
+                if (index > 1) { initSliderSystem(); }
+            };
+        }
+
+        let slideIndex = 1;
+        let slideInterval;
+
+        function initSliderSystem() {
+            createDots();
+            showSlides(slideIndex);
+            startAutoSlide();
+        }
+
+        function createDots() {
+            const slides = document.getElementsByClassName("mySlides");
+            const dotsContainer = document.getElementById("dots-container");
+            for (let i = 0; i < slides.length; i++) {
+                let dot = document.createElement("span");
+                dot.className = "dot";
+                dot.onclick = function() { currentSlide(i + 1); };
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function plusSlides(n) {
+            clearInterval(slideInterval);
+            showSlides(slideIndex += n);
+            startAutoSlide();
+        }
+
+        function currentSlide(n) {
+            clearInterval(slideInterval);
+            showSlides(slideIndex = n);
+            startAutoSlide();
+        }
+
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("dot");
+            if (slides.length === 0) return;
+            if (n > slides.length) {slideIndex = 1}    
+            if (n < 1) {slideIndex = slides.length}
+            for (i = 0; i < slides.length; i++) { slides[i].style.display = "none"; }
+            for (i = 0; i < dots.length; i++) { dots[i].className = dots[i].className.replace(" active", ""); }
+            slides[slideIndex-1].style.display = "block";  
+            if(dots.length > 0) { dots[slideIndex-1].className += " active"; }
+        }
+
+        function startAutoSlide() {
+            slideInterval = setInterval(function() { showSlides(slideIndex += 1); }, 3000); 
+        }
+
+        // FAQ Toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all other FAQs
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                    });
+                    
+                    // Toggle current FAQ
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
